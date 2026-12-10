@@ -1,0 +1,12 @@
+.venv/
+.runtime/
+_work/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.zip
+Task 6.pdf
+server/*.log
+server/*.db
+server/accounts.*
+
